@@ -7,3 +7,10 @@
 - Click "Create Atlas" to download and generate the map
 - Move generated NCalBig.gemf file to /ROS-Mobile/app/src/main/assets/
 - Follow build from source instructions [here](https://github.com/NoahTarr/Agkit-Mobile#built-from-source)
+
+##### Switching from offline to online GPS Maps: 
+- Set map.SetUseDataConnection() from false to true
+- Set tile source from offline to online source with map.SetTileSource()
+- Comment out other code that initializes assets/NCalBig.gemf and new tile sources
+- Turn on "Mobile data always active" in Android developer options. Requires SIM card. [Issue thread](https://github.com/ROS-Mobile/ROS-Mobile-Android/issues/9)
+
