@@ -4,9 +4,28 @@
 * [GPS Map Customization](https://github.com/NoahTarr/Agkit-Mobile/wiki/GPS-Maps)
 
 ## The Team
-A list of your team members   
 
-**Persons Name**   
-*Major*: major   
-*School*: school attending if applicable   
-*LinkedIn*: Link to persons linked in   
+**Noah Tarr**   
+*Major*: Computer Engineering  
+*School*: University of California, Davis  
+*LinkedIn*: https://www.linkedin.com/in/noahtarr/  
+
+**Neil Katahira**   
+*Major*: Computer Engineering  
+*School*: University of California, Davis  
+*LinkedIn*: https://www.linkedin.com/in/neilkatahira/  
+
+**Varsha Senthil**   
+*Major*: 
+*School*: University of California, Davis  
+*LinkedIn*: https://linkedin.com/in/varshasenthil  
+
+**Dillon MacDonald**   
+*Major*:  Computer Engineering  
+*School*: University of California, Davis  
+*LinkedIn*: 
+
+**Nolan Pisors**   
+*Major*: Electrical Engineering  
+*School*: University of California, Davis  
+*LinkedIn*: 
