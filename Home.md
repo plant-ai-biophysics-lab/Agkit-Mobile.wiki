@@ -3,9 +3,6 @@
 * [Editing and Adding ROS Nodes](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/How-to-contribute%3F#addOwnNodes)
 * [GPS Map Customization](https://github.com/NoahTarr/Agkit-Mobile/wiki/GPS-Maps)
 
-## About
-A description of your project
-
 ## The Team
 A list of your team members   
 
