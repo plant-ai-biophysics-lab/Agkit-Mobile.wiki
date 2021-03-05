@@ -16,7 +16,7 @@
 *LinkedIn*: https://www.linkedin.com/in/neilkatahira/  
 
 **Varsha Senthil**   
-*Major*: Electrical Engineering
+*Major*: Electrical Engineering  
 *School*: University of California, Davis  
 *LinkedIn*: https://linkedin.com/in/varshasenthil  
 
