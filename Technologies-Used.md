@@ -1,11 +1,6 @@
 ## Front-End
-* Front-End tech 1
-* Front-End tech 2
+* Android
 
 ## Back-End
-* Back-End tech 1
-* Back-End tech 2
-
-## Services
-* Service 1
-* Service 2
+* Robot Operating System (ROS)
+* Java
