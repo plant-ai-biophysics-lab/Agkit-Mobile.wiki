@@ -1,5 +1,5 @@
 ##### Installing and generating offline GPS Maps:
-- Pre-Made map: [Google Drive](https://drive.google.com/file/d/1f4EueSAxT_MA9kzgfSMTMXJwo0Um6Vta/view?usp=sharing). Download and move to /ROS-Mobile/app/src/main/assets/ and follow "Build from source" instruction above
+- Pre-Made map: [Google Drive](https://drive.google.com/file/d/1f4EueSAxT_MA9kzgfSMTMXJwo0Um6Vta/view?usp=sharing). Download and move to /ROS-Mobile/app/src/main/assets/ and follow "Build from source" instruction above. Courtesy of the USGS National Topo Map.
 - Alternatively, download and install the latest stable version of [MOBAC](https://mobac.sourceforge.io/)
 - Go to Atlas > New Atlas. Name the new atlas "NCalBig", and select the format "Osmdroid GEMF"
 - Select Map source as "USGS National Map Satellite & Topo" and select zoom levels 1-15
