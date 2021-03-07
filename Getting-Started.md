@@ -1,7 +1,1 @@
-### First steps
-A list of first steps
-
-### Software needed
-A list of software to download
-
-### Anything else
+### [Requirements and Installation Instructions](https://github.com/NoahTarr/Agkit-Mobile#requirements)
