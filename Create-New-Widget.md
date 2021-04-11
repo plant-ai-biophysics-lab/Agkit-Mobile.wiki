@@ -1,12 +1,7 @@
 **Add your own Nodes / Widgets _(Copied from [ROS-Mobile Wiki](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/How-to-contribute%3F#add-your-own-nodes--widgets))_**:
 
-If you like to add your own nodes to the app and contribute them to the project, we recommend the following procedure:
-
-Fork the repository to your own GitHub account by hitting the fork button at the upper right corner.
-Download the repository to your PC, e.g. using
-git clone https://github.com/yourUserName/ROS-Mobile-Android.git
 Add your own Node/Widget by adding a new folder named nodename in the _app/src/main/java/com/schneewittchen/rosandroid/widgets folder. This will be your node/widget folder which contains the main classes and functionalities. Add to your node folder the four java classes: NodeNameData, NodeNameDetailVH, NodeNameView, NodeNameEntity
-Therefore, we recommend to simply copy an existing node folder and rename it accordingly.
+We recommend simply copying an existing node folder and rename it accordingly. Then make changes to this copied widget as needed.
 
 
 * Adapt the four java classes:
