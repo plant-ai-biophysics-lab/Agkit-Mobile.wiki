@@ -6,7 +6,7 @@ Java code widget: *../app/src/main/java/com/schneewittchen/rosandroid/widgets/*
 
 widget layouts: *../app/src/main/res/layout*
 
-list of widgets to appear on the list in the app: *../app/src/main/res/values/widgets.xml*
+list of widgets to appear on the add list in the app: *../app/src/main/res/values/widgets.xml*
 
 ## Layout
 This includes all XML files for widgets and other app views.
