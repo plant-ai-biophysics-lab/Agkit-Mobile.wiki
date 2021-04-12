@@ -5,11 +5,12 @@ Code for widgets is split between multiple directories.
 Java code widget: *../app/src/main/java/com/schneewittchen/rosandroid/widgets/*
 
 widget layouts: *../app/src/main/res/layout*
+* This is not what the widgets look like in the main view, rather, what their configs look like when you are added them.
 
 list of widgets to appear on the add list in the app: *../app/src/main/res/values/widgets.xml*
 
 ## Layout
-This includes all XML files for widgets and other app views.
+This includes all XML files for widgets and other app views. 
 
 *../app/src/main/res/layout/*
 
